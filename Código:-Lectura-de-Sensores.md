@@ -187,6 +187,7 @@ def Inductivo():
 				time.sleep(1)
 				disp.image(image)
 				disp.show()
+				p.stop()
 			else:
 				induc=-1
 				
@@ -205,6 +206,7 @@ def Inductivo():
 				time.sleep(1)
 				disp.image(image)
 				disp.show()
+				p.stop()
 			else:
 				induc=-1
 		
