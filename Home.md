@@ -1,1 +1,7 @@
-Welcome to the ProyectoFinal wiki!
+- [Inicio](https://github.com/AaroniSalinas/ProyectoFinal)
+- [ReadMe](https://github.com/AaroniSalinas/ProyectoFinal/blob/main/README.md)
+- [Código: Lectura de Sensores](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Lectura-de-Sensores)
+- [Código: Interfaz (Creación)](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Interfaz-(Creaci%C3%B3n))
+- [Código: Interfaz (Ejecución)](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Interfaz-(Ejecuci%C3%B3n))
+- [Código: WIA](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-WIA)
+- [Video Funcional](https://github.com/AaroniSalinas/ProyectoFinal/wiki/Video-Funcional)
