@@ -28,7 +28,7 @@ Inicialización
         self.Inductivo.clicked.connect(lambda:  self.pantallaInd("Sensor Inductivo"))
         self.Ultrasonico.clicked.connect(lambda:  self.pantallaUltra("Sensor Ultrasonico"))
 ```
-Actualizar Tabla de Acelerómetro
+Actualizar pantalla de Acelerómetro
 ```Python
     def pantallaAce(self,texto):   
         self.label.setFont(QtGui.QFont('SansSerif', 10))
@@ -67,7 +67,7 @@ Actualizar pantalla ultrasónico
         self.inicio(str(Ultrasonico()),now.toString(Qt.ISODate),tiempo.toString(Qt.DefaultLocaleLongDate))
         self.agregar()
 ```
-Actualizar tablas
+Actualizar Tablas
 ```Python
     def inicio(self,uno,dos,tres):
     	self.datos.append((uno,dos,tres)) 
