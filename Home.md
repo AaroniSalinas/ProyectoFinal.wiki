@@ -3,5 +3,5 @@
 - [Código: Lectura de Sensores](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Lectura-de-Sensores)
 - [Código: Interfaz (Creación)](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Interfaz-(Creaci%C3%B3n))
 - [Código: Interfaz (Ejecución)](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Interfaz-(Ejecuci%C3%B3n))
-- [Código: Blynk](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-WIA)
+- [Código: Blynk](https://github.com/AaroniSalinas/ProyectoFinal/wiki/C%C3%B3digo:-Blynk)
 - [Video Funcional](https://github.com/AaroniSalinas/ProyectoFinal/wiki/Video-Funcional)
